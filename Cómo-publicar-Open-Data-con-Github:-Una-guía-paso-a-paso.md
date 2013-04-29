@@ -47,7 +47,7 @@ En el caso del archivo Transporte.csv, las últimas 3 líneas en realidad no sir
 Después de guardar el archivo, vamos nuevamente al cliente de github, el cual ha detectado el cambio. Las líneas en rojo indica líneas que han sido eliminadas, si hay líneas en verde quiere decir que han sido agregada.
 
 
-##Creamos un nuevo commit, esta vez indicando que hemos eliminado las líneas sin usar.
+Creamos un nuevo commit, esta vez indicando que hemos eliminado las líneas sin usar.
 
 
 Cada vez que agreguemos nuevos datasets o editemos algunos existentes, debemos crear un nuevo commit y sincronizar, de manera que los cambios se vean reflejados en github. github mantendrá todo el historial de cambios realizados, los archivos agregados y eliminados, quién realizó los cambios, etc.
