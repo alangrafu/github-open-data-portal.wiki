@@ -81,15 +81,8 @@ Para simplificar el proceso de mostrar el contenido del repositorio en otros sit
   GDP.render("#datasets");
 </script>
 ```
-
-<div id="datasets"></div>
-  <script src="https://raw.github.com/alangrafu/github-open-data-portal/master/app/js/jquery.min.js"></script>
-  <script src='https://raw.github.com/alangrafu/github-open-data-portal/master/app/js/main.js'></script>
-  <script>
-  GDP.config.userName = 'alangrafu'; //Nombre del usuario
-  GDP.config.projectName = 'github-open-data-portal'; //nombre del repositorio
-  GDP.render("#datasets");
-</script>
+##Demo
+Un ejemplo del script en acción puede ser visto en [http://graves.cl/example-github-opendata](http://graves.cl/example-github-opendata)
 
 ##En resumen
 
