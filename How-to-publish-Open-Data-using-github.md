@@ -11,23 +11,22 @@ For the sake of this example, data and software are the same :-) GIT provides a 
 ##Ok, you convinced me, what's next?
 
 First, it is necessary to got to http://github.com and create an account if you don't have one already. Second, it is highly recommended to download the Github cliente (only for Mac and Windows), which provides a nice GUI.
+
 ![Bajar cliente github](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github1.png)
 
-##Crear un repositorio
+##Create a repository
 
-En el cliente de github, creamos un nuevo repositorio. Al mío lo llamaré github-open-data-portal:
+In the client, we can create a new repository. For this example I will call it `github-open-data-portal`:
 
-![Crear nuevo repositorio 1](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github2.png)
+![Create new repository 1](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github2.png)
 
-![Crear nuevo repositorio 2](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github3.png)
+![Create new repository 2](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github3.png)
 
+Inside the repository I'll create a new folder called `data`:
 
+![Create directory data](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github4.png)
 
-Dentro del repositorio, crearé un directorio llamado data:
-
-![Crear directorio data](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github4.png)
-
-##Agregar datasets
+##Add datasets
 
 Para efectos del ejemplo, simplemente bajé datos de datos.gob.cl: el listado de cooperativas de transporte (http://datos.gob.cl/datasets/ver/3877) y listado de cooperativas de trabajo (http://datos.gob.cl/datasets/ver/3870). Tomé estos archivos y los guardé en el directorio data recién creado.
 
