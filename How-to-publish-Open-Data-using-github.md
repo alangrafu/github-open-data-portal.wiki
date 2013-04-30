@@ -6,12 +6,13 @@ Github is a company that offers hosting for software projects, based on the [GIT
 
 ##If it is for software, why usiing it for data?
 
-Bueno, porque en realidad datos y software son lo mismo para este caso :-) GIT provee un sistema de versionamiento de archivos, por lo que se hace fácil hacer cambios a los datos. Asimismo, GitHub permite hacer forks, es decir, crear réplicas copias de un repositorio ya existente. Esta copia puede ser modificada a gusto y es independiente de la versión original. Eventualmente se puede aplicar los cambios realizados en la copia al repositorio original (por ejemplo, cuando se escribe un parche). GitHub facilita este proceso al permitir hacer pull requests, es decir, pedir al dueño del repositorio original que acepte los cambios hechos en la réplica. Como GIT es un sistema de control de versiones, cualquier cambio en los archivos queda marcado y es muy fácil ver el historial de estos. Todo lo anterior hace de git un sistema ideal para publicar y mantener datos abiertos.
+For the sake of this example, data and software are the same :-) GIT provides a versioning system for files that makes it easy to add and keep track of changes in datasets. Also, GitHub provides a feature called _forks_, where other users can replicate an existing repository. This copy can be modified and it is independent of the original version. Eventually, it is possible to apply the changes to the original repository (e.g., a patch fixing a bug). Github makes this proces easy, by providing _pull requests_, i.e., it is possible to ask the owner of the original repository to accept and adopt the changes made in the fork. Since GIT is a versioning control system, any change will be recorded and can be seen in the historical logs. All of the above makes GIT a nice system to publish and keep track of Open Data.
 
-##Ok, me convenciste, ¿Qué tengo que hacer ahora?
+##Ok, you convinced me, what's next?
 
-Lo primero es ir a http://github.com y crear una cuenta, si es que no tienes una ya. Segundo, es altamente recomendable bajar el cliente para tener una GUI amigable (sólo para Mac y Windows).
+First, it is necessary to got to http://github.com and create an account if you don't have one already. Second, it is highly recommended to download the Github cliente (only for Mac and Windows), which provides a nice GUI.
 ![Bajar cliente github](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github1.png)
+
 ##Crear un repositorio
 
 En el cliente de github, creamos un nuevo repositorio. Al mío lo llamaré github-open-data-portal:
