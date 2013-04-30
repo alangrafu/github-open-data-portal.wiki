@@ -71,6 +71,17 @@ Demo
 
 Para simplificar el proceso de mostrar el contenido del repositorio en otros sitios, hice una pequeña aplicación que usa la API de GitHub donde se lista todos los archivos disponibles en el directorio data del repositorio a definir. Para hacer esto, es necesario copiar el siguiente código dentro de una página web:
 
+```
+<div id="datasets"></div>
+  <script src="https://raw.github.com/alangrafu/github-open-data-portal/master/app/js/jquery.min.js"></script>
+  <script src='https://raw.github.com/alangrafu/github-open-data-portal/master/app/js/main.js'></script>
+  <script>
+  GDP.config.userName = 'alangrafu'; //Nombre del usuario
+  GDP.config.projectName = 'github-open-data-portal'; //nombre del repositorio
+  GDP.render("#datasets");
+</script>
+```
+
 <div id="datasets"></div>
   <script src="https://raw.github.com/alangrafu/github-open-data-portal/master/app/js/jquery.min.js"></script>
   <script src='https://raw.github.com/alangrafu/github-open-data-portal/master/app/js/main.js'></script>
