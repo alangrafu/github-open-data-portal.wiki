@@ -28,22 +28,19 @@ Inside the repository I'll create a new folder called `data`:
 
 ##Add datasets
 
-Para efectos del ejemplo, simplemente bajé datos de datos.gob.cl: el listado de cooperativas de transporte (http://datos.gob.cl/datasets/ver/3877) y listado de cooperativas de trabajo (http://datos.gob.cl/datasets/ver/3870). Tomé estos archivos y los guardé en el directorio data recién creado.
+For this example, I simply took some datasets from http://datos.gob.cl: Datasets 3877 (http://datos.gob.cl/datasets/ver/3877) and Dataset 3870 (http://datos.gob.cl/datasets/ver/3870). I took these files and put them in the `data` directory I just created.
 
-Si vamos al cliente de GitHub, veremos que ha detectado que los archivos han sido agregados
+In the GitHub client, we can see that the files have been detected
 
-![Agregando datasets](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github5.png)
+![Adding datasets](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github5.png)
 
+In order to upload them, we need to do a `commit`, that is, we store the current state of the repository: The new files are selected by default and we only need to describe these new additions to the repository:
 
-Para subirlos, sólo necesitamos hacer un commit, es decir, se guarda el estado actual del repositorio: Los archivos ya están seleccionados por defecto y sólo debemos describir qué cambio estamos haciendo al repositorio.
+![Doing commit](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github6.png)
 
+Finally, we press on `commit & sync`, and the client will upload the changes to GitHub
 
-![Haciendo commit](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github6.png)
-
-
-Finalmente presionamos en commit & sync, lo que subirá los cambios a GitHub
-
-![Haciendo commit 2](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github7.png)
+![Doing commit 2](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github7.png)
 
 ##Modificando datasets
 
