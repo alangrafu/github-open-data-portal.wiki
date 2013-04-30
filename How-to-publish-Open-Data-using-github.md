@@ -1,3 +1,5 @@
+*This article is translated from http://manzanamecanica.org/2013/04/como_publicar_open_data_con_github_una_guia_paso_a_paso.html**
+
 Many organizations have little resources for "extra" activities, such as create their own Open Data portals. For example, small municipalities and towns do not have the time, personel or budget to expose datasets that could be useful and relevant for the community. In order to alleviate this situation, I present a simple method to publish Open Data using Github.
 
 ##What is GitHub?
@@ -42,22 +44,21 @@ Finally, we press on `commit & sync`, and the client will upload the changes to 
 
 ![Doing commit 2](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github7.png)
 
-##Modificando datasets
+##Modifying datasets
 
-En el caso del archivo Transporte.csv, las últimas 3 líneas en realidad no sirven para nada, y queremos eliminarlas. Abrimos el archivo con un editor de texto y las eliminamos.
+In the case of the file `Transporte.csv`, the last 3 lines are garbage and we want to remove them. We open this file with a text editor and remove the last 3 lines.
 
-![Editando dataset](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github8.png)
+![Editing dataset](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github8.png)
 
-Después de guardar el archivo, vamos nuevamente al cliente de github, el cual ha detectado el cambio. Las líneas en rojo indica líneas que han sido eliminadas, si hay líneas en verde quiere decir que han sido agregada.
+After saving the file, we can go again to the GitHub cliente and find that it detected the changes made to `Transporte.csv`. The lines in red indicate that they have been removed. Green lines may indicate lines that has been added.
 
-![Guardando cambios](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github9.png)
+![Saving cambios](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github9.png)
 
-Creamos un nuevo commit, esta vez indicando que hemos eliminado las líneas sin usar.
+We create a new commit, this time indicating that we have remove some lines from a dataset
 
+Everytime we add or modify datasets, we need to create a new commit and sync with the github repository, to upload the changes. GitHub will keep the whole log of changes, files added/removed, who made each change, etc.
 
-Cada vez que agreguemos nuevos datasets o editemos algunos existentes, debemos crear un nuevo commit y sincronizar, de manera que los cambios se vean reflejados en github. github mantendrá todo el historial de cambios realizados, los archivos agregados y eliminados, quién realizó los cambios, etc.
-
-##Licencia
+##License
 
 Es importante dejar en claro cómo estamos publicando los datos en términos legales. Una medida sencilla y razonable es tener un archivo LICENCIA (o LICENSE en inglés) que describa estos términos. En nuestro ejemplo, los datasets publicados por datos.gob.cl están licenciados bajo [CC-3.0-BY](http://creativecommons.org/licenses/by/3.0/cl/), por lo que agregamos esa licencia en nuestro repositorio.
 
