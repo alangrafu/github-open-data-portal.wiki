@@ -68,7 +68,7 @@ People can now access our data by going to our github repository (in this exampl
 
 #Demo
 
-Para simplificar el proceso de mostrar el contenido del repositorio en otros sitios, hice una pequeña aplicación que usa la API de GitHub donde se lista todos los archivos disponibles en el directorio data del repositorio a definir. Para hacer esto, es necesario copiar el siguiente código dentro de una página web:
+In order to simplify the process of showing the content of a repository in other sites (e.g., the official page of an organization), I wrote a small application that uses the Github's API to list all the datasets available in folder `data` of a repository. To make this app work, you need to copy and adapt the following code:
 
 ```
 <div id="datasets"></div>
@@ -80,14 +80,16 @@ Para simplificar el proceso de mostrar el contenido del repositorio en otros sit
   GDP.render("#datasets");
 </script>
 ```
-##Demo
-Un ejemplo del script en acción puede ser visto en [http://graves.cl/example-github-opendata](http://graves.cl/example-github-opendata)
 
-##En resumen
+An example of the app can be seen at [http://graves.cl/example-github-opendata](http://graves.cl/example-github-opendata)
 
-Cada vez se hace más fácil publicar datos en la Web. Utilizando este método es posible publicar datos en 10 minutos o menos. Los pasos a seguir serían:
+##Conclusion
 
-* Crear cuenta en github y bajar cliente
-* Crear repositorio (o hacer un fork al de ejempo github-open-data-portal)
-* Agregar todos los datasets que se quiera en directorio data
-* Opcionalmente, usar el sistema de listado disponible en el ejemplo para listar los archivos disponibles en otras páginas web
+It is easy to publish data on the Web. Using the method described above is it even simpler to publish datasets in 10 minutes or less. You just need to follow these steps:
+
+
+* Create an account in github (if you don't have one) and download the github cliente
+* Create a repository (or fork the one in the example)
+* Add all the datasets you want in the `data` folder
+* Add de right license in the `LICENSE` file
+* Eventually you can use the script shown in the demo to list all the datasets available in other webpages
