@@ -90,5 +90,6 @@ Cada vez se hace más fácil publicar datos en la Web. Utilizando este método e
 
 * Crear cuenta en github y bajar cliente
 * Crear repositorio (o hacer un fork al de ejempo github-open-data-portal)
-* Agregar todos los datasets que se quiera en directorio data
+* Agregar todos los datasets que se quiera en directorio `data`
+* Agregar la licencia con la que se quiere publicar los datos en el archivo `LICENSE`
 * Opcionalmente, usar el sistema de listado disponible en el ejemplo para listar los archivos disponibles en otras páginas web
