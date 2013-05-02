@@ -75,8 +75,8 @@ In order to simplify the process of showing the content of a repository in other
   <script src="https://raw.github.com/alangrafu/github-open-data-portal/master/app/js/jquery.min.js"></script>
   <script src='https://raw.github.com/alangrafu/github-open-data-portal/master/app/js/main.js'></script>
   <script>
-  GDP.config.userName = 'alangrafu'; //Nombre del usuario
-  GDP.config.projectName = 'github-open-data-portal'; //nombre del repositorio
+  GDP.config.userName = 'alangrafu'; //User name
+  GDP.config.projectName = 'github-open-data-portal'; //Repository name
   GDP.render("#datasets");
 </script>
 ```
