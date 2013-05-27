@@ -12,7 +12,7 @@ For the sake of this example, data and software are the same :-) GIT provides a 
 
 ##Ok, you convinced me, what's next?
 
-First, it is necessary to got to http://github.com and create an account if you don't have one already. Second, it is highly recommended to download the Github cliente (only for Mac and Windows), which provides a nice GUI.
+First, it is necessary to got to http://github.com and create an account if you don't have one already. Second, it is highly recommended to download the Github client (only for Mac and Windows), which provides a nice GUI.
 
 ![Download github client](https://raw.github.com/alangrafu/github-open-data-portal/images/images/od_github1.png)
 
